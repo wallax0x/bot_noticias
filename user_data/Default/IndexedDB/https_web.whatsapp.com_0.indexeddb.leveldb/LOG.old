@@ -1,0 +1,116 @@
+2025/09/10-11:25:37.415 1cfc3 Reusing MANIFEST /home/mag0/Área de trabalho/PROJETOSDOCURSO/botpythonwa/user_data/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/10-11:25:37.418 1cfc3 Recovering log #2104
+2025/09/10-11:25:37.420 1cfc3 Reusing old log /home/mag0/Área de trabalho/PROJETOSDOCURSO/botpythonwa/user_data/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/002104.log 
+2025/09/10-11:25:38.180 1cfc8 Compacting 1@0 + 1@1 files
+2025/09/10-11:25:38.210 1cfc8 Generated table #2107@0: 20581 keys, 173920 bytes
+2025/09/10-11:25:38.213 1cfc8 Generated table #2108@0: 1668 keys, 31913 bytes
+2025/09/10-11:25:38.241 1cfc8 Generated table #2109@0: 17909 keys, 486664 bytes
+2025/09/10-11:25:38.241 1cfc8 Compacted 1@0 + 1@1 files => 692497 bytes
+2025/09/10-11:25:38.243 1cfc8 compacted to: files[ 0 3 37 0 0 0 0 ]
+2025/09/10-11:25:39.114 1cfc6 Level-0 table #2111: started
+2025/09/10-11:25:39.121 1cfc6 Level-0 table #2111: 32534 bytes OK
+2025/09/10-11:25:39.124 1cfc6 Delete type=0 #2104
+2025/09/10-11:25:39.124 1cfc6 Delete type=2 #2105
+2025/09/10-11:25:39.124 1cfc6 Delete type=2 #2092
+2025/09/10-11:25:39.125 1cfc3 Manual compaction at level-0 from '\x006\x00\x00\x00' @ 72057594037927935 : 1 .. '\x007\x00\x00\x00' @ 0 : 0; will stop at '\x006\x00\x00\x05' @ 5213854 : 1
+2025/09/10-11:25:39.125 1cfc3 Compacting 1@0 + 3@1 files
+2025/09/10-11:25:39.148 1cfc3 Generated table #2112@0: 21305 keys, 184788 bytes
+2025/09/10-11:25:39.153 1cfc3 Generated table #2113@0: 1668 keys, 31913 bytes
+2025/09/10-11:25:39.193 1cfc3 Generated table #2114@0: 18173 keys, 493624 bytes
+2025/09/10-11:25:39.193 1cfc3 Compacted 1@0 + 3@1 files => 710325 bytes
+2025/09/10-11:25:39.195 1cfc3 compacted to: files[ 0 3 37 0 0 0 0 ]
+2025/09/10-11:25:39.196 1cfc3 Delete type=2 #2111
+2025/09/10-11:25:39.197 1cfc3 Manual compaction at level-0 from '\x006\x00\x00\x05' @ 5213854 : 1 .. '\x007\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/10-11:25:41.879 1cfc4 Compacting 1@1 + 10@2 files
+2025/09/10-11:25:41.917 1cfc4 Generated table #2115@1: 1201 keys, 2142221 bytes
+2025/09/10-11:25:41.941 1cfc4 Generated table #2116@1: 1188 keys, 2142433 bytes
+2025/09/10-11:25:41.971 1cfc4 Generated table #2117@1: 1626 keys, 2147953 bytes
+2025/09/10-11:25:42.039 1cfc4 Generated table #2118@1: 3337 keys, 2163243 bytes
+2025/09/10-11:25:42.186 1cfc4 Generated table #2119@1: 29968 keys, 2221047 bytes
+2025/09/10-11:25:42.348 1cfc4 Generated table #2120@1: 25756 keys, 2275545 bytes
+2025/09/10-11:25:42.456 1cfc4 Generated table #2121@1: 24219 keys, 2272856 bytes
+2025/09/10-11:25:42.551 1cfc4 Generated table #2122@1: 26351 keys, 2265817 bytes
+2025/09/10-11:25:42.640 1cfc4 Generated table #2123@1: 39354 keys, 2257876 bytes
+2025/09/10-11:25:42.693 1cfc4 Generated table #2124@1: 18489 keys, 1368118 bytes
+2025/09/10-11:25:42.694 1cfc4 Compacted 1@1 + 10@2 files => 21257109 bytes
+2025/09/10-11:25:42.696 1cfc4 compacted to: files[ 0 2 37 0 0 0 0 ]
+2025/09/10-11:25:42.698 1cfc4 Delete type=2 #2084
+2025/09/10-11:25:42.698 1cfc4 Delete type=2 #2086
+2025/09/10-11:25:42.698 1cfc4 Delete type=2 #2108
+2025/09/10-11:25:42.699 1cfc4 Delete type=2 #2088
+2025/09/10-11:25:42.699 1cfc4 Delete type=2 #2085
+2025/09/10-11:25:42.699 1cfc4 Delete type=2 #2109
+2025/09/10-11:25:42.699 1cfc4 Delete type=2 #2107
+2025/09/10-11:25:42.699 1cfc4 Delete type=2 #2080
+2025/09/10-11:25:42.699 1cfc4 Delete type=2 #2079
+2025/09/10-11:25:42.699 1cfc4 Delete type=2 #2083
+2025/09/10-11:25:42.700 1cfc4 Delete type=2 #2087
+2025/09/10-11:25:42.700 1cfc4 Delete type=2 #2082
+2025/09/10-11:25:42.701 1cfc4 Delete type=2 #2113
+2025/09/10-11:25:42.701 1cfc4 Delete type=2 #2081
+2025/09/10-11:25:42.759 1cfc4 Compacting 1@1 + 2@2 files
+2025/09/10-11:25:42.870 1cfc4 Generated table #2125@1: 86454 keys, 2237704 bytes
+2025/09/10-11:25:42.954 1cfc4 Generated table #2126@1: 88908 keys, 2258020 bytes
+2025/09/10-11:25:42.955 1cfc4 Generated table #2127@1: 14 keys, 3328 bytes
+2025/09/10-11:25:42.956 1cfc4 Compacted 1@1 + 2@2 files => 4499052 bytes
+2025/09/10-11:25:42.957 1cfc4 compacted to: files[ 0 1 38 0 0 0 0 ]
+2025/09/10-11:25:42.958 1cfc4 Delete type=2 #2102
+2025/09/10-11:25:42.958 1cfc4 Delete type=2 #2101
+2025/09/10-11:25:42.958 1cfc4 Delete type=2 #2112
+2025/09/10-11:25:51.469 1cfc4 Compacting 1@1 + 9@2 files
+2025/09/10-11:25:51.542 1cfc4 Generated table #2128@1: 19012 keys, 2155879 bytes
+2025/09/10-11:25:51.577 1cfc4 Generated table #2129@1: 7268 keys, 2132742 bytes
+2025/09/10-11:25:51.612 1cfc4 Generated table #2130@1: 4764 keys, 2127365 bytes
+2025/09/10-11:25:51.731 1cfc4 Generated table #2131@1: 112399 keys, 2267024 bytes
+2025/09/10-11:25:51.843 1cfc4 Generated table #2132@1: 107148 keys, 2258230 bytes
+2025/09/10-11:25:51.981 1cfc4 Generated table #2133@1: 107323 keys, 2259602 bytes
+2025/09/10-11:25:52.136 1cfc4 Generated table #2134@1: 106550 keys, 2258525 bytes
+2025/09/10-11:25:52.286 1cfc4 Generated table #2135@1: 106749 keys, 2258909 bytes
+2025/09/10-11:25:52.343 1cfc4 Generated table #2136@1: 56066 keys, 1352169 bytes
+2025/09/10-11:25:52.343 1cfc4 Compacted 1@1 + 9@2 files => 19070445 bytes
+2025/09/10-11:25:52.345 1cfc4 compacted to: files[ 0 0 38 0 0 0 0 ]
+2025/09/10-11:26:01.889 1cfc3 Level-0 table #2138: started
+2025/09/10-11:26:01.943 1cfc3 Level-0 table #2138: 1261955 bytes OK
+2025/09/10-11:26:01.946 1cfc3 Delete type=2 #2114
+2025/09/10-11:26:01.947 1cfc3 Delete type=2 #2096
+2025/09/10-11:26:01.947 1cfc3 Delete type=2 #2099
+2025/09/10-11:26:01.947 1cfc3 Delete type=2 #2095
+2025/09/10-11:26:01.947 1cfc3 Delete type=2 #2094
+2025/09/10-11:26:01.947 1cfc3 Delete type=2 #2064
+2025/09/10-11:26:01.947 1cfc3 Delete type=2 #2100
+2025/09/10-11:26:01.947 1cfc3 Delete type=2 #2097
+2025/09/10-11:26:01.947 1cfc3 Delete type=2 #2065
+2025/09/10-11:26:01.948 1cfc3 Delete type=2 #2098
+2025/09/10-11:26:01.948 1cfc3 Delete type=0 #2110
+2025/09/10-11:26:02.024 1cfc4 Compacting 1@0 + 0@1 files
+2025/09/10-11:26:02.072 1cfc4 Generated table #2139@0: 24889 keys, 444576 bytes
+2025/09/10-11:26:02.074 1cfc4 Generated table #2140@0: 83 keys, 25516 bytes
+2025/09/10-11:26:02.086 1cfc4 Generated table #2141@0: 5041 keys, 163203 bytes
+2025/09/10-11:26:02.090 1cfc4 Generated table #2142@0: 725 keys, 35329 bytes
+2025/09/10-11:26:02.091 1cfc4 Compacted 1@0 + 0@1 files => 668624 bytes
+2025/09/10-11:26:02.092 1cfc4 compacted to: files[ 0 4 38 0 0 0 0 ]
+2025/09/10-11:26:02.094 1cfc4 Delete type=2 #2138
+2025/09/10-11:26:02.144 1cfc3 Compacting 1@1 + 10@2 files
+2025/09/10-11:26:02.198 1cfc3 Generated table #2143@1: 2366 keys, 2153493 bytes
+2025/09/10-11:26:02.250 1cfc3 Generated table #2144@1: 2322 keys, 2148459 bytes
+2025/09/10-11:26:02.293 1cfc3 Generated table #2145@1: 1200 keys, 2144202 bytes
+2025/09/10-11:26:02.317 1cfc3 Generated table #2146@1: 1189 keys, 2143797 bytes
+2025/09/10-11:26:02.359 1cfc3 Generated table #2147@1: 1670 keys, 2147264 bytes
+2025/09/10-11:26:02.416 1cfc3 Generated table #2148@1: 3332 keys, 2163651 bytes
+2025/09/10-11:26:02.553 1cfc3 Generated table #2149@1: 30269 keys, 2223694 bytes
+2025/09/10-11:26:02.712 1cfc3 Generated table #2150@1: 25757 keys, 2275477 bytes
+2025/09/10-11:26:02.860 1cfc3 Generated table #2151@1: 24249 keys, 2274472 bytes
+2025/09/10-11:26:02.972 1cfc3 Generated table #2152@1: 25964 keys, 2229613 bytes
+2025/09/10-11:26:02.972 1cfc3 Compacted 1@1 + 10@2 files => 21904122 bytes
+2025/09/10-11:26:02.974 1cfc3 compacted to: files[ 0 3 38 0 0 0 0 ]
+2025/09/10-11:26:02.975 1cfc3 Delete type=2 #2050
+2025/09/10-11:26:02.976 1cfc3 Delete type=2 #2116
+2025/09/10-11:26:02.977 1cfc3 Delete type=2 #2121
+2025/09/10-11:26:02.977 1cfc3 Delete type=2 #2118
+2025/09/10-11:26:02.977 1cfc3 Delete type=2 #2122
+2025/09/10-11:26:02.977 1cfc3 Delete type=2 #2140
+2025/09/10-11:26:02.977 1cfc3 Delete type=2 #2119
+2025/09/10-11:26:02.977 1cfc3 Delete type=2 #2049
+2025/09/10-11:26:02.977 1cfc3 Delete type=2 #2120
+2025/09/10-11:26:02.978 1cfc3 Delete type=2 #2117
+2025/09/10-11:26:02.978 1cfc3 Delete type=2 #2115
