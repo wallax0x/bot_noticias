@@ -8,7 +8,7 @@ from selenium.webdriver.support import expected_conditions as EC
 import database_manager as db
 
 # --- CONFIGURAÇÕES ---
-API_KEY = "199f4e250b9c47468f55c0883f363f5b" #gere no site
+API_KEY = "" #gere no site
 QUERY = "coisas do mundo"
 
 # --- FUNÇÃO DA API (Simplificada) ---
